@@ -245,6 +245,7 @@ The project is still in development. Areas identified for improvement include:
 - Buttons may not respond from the first click and may require additional clicks.
 - Additional patient scenarios and clinical conditions.
 - More detailed character animations.
+- Improve UI text alignment, spacing and readability.
 - More immersive and realistic data (Vitals for exemple, the current ones used all fall within the normal/healthy range).
 - Easter Eggs for extra points.
 - Improved environmental audio and sound design.
