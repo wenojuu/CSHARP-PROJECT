@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a42b3bb4a5324c4ca03d5dc977a1bab, type: 3}
+  m_Name: P4
+  m_EditorClassIdentifier: Assembly-CSharp::PatientCase
+  patientId: P004
+  patientName: TillyGilly
+  wristbandId: P004
+  allergies: []
+  medication: Amlodipine
+  fastingStatus: Compliant
+  consentStatus: Not signed
+  prescribedAntibiotic: Amoxicillin
+  lastMealTime: 21:00 previous evening
+  hoursSinceLastMeal: 11
+  heartRate: 79
+  temperature: 36.9
+  bloodPressure: 130/84
+  oxygenSaturation: 98
+  consentSigned: 0
+  expectedDecision: 1
