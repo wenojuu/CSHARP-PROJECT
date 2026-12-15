@@ -118,6 +118,8 @@ The project follows a component-based architecture using Unity and C#.
 | `DebriefManager` | Calculates and displays assessment results. |
 | `SessionSummary` | Stores the final assessment summary. |
 
+Among other scripts..
+
 ## Technologies Used
 
 - **Unity:** 3D game engine and development environment.
@@ -182,7 +184,7 @@ PreOperativeNursingAssessment/
 └── README.md
 ```
 
-*Note: This is a suggested structure. Adjust folder names and files to reflect the actual organisation of your Unity project.*
+*Note: This is a suggested structure. May or may not be identical to the one within this project. Adjust folder names and files to reflect the actual organisation of your Unity project.*
 
 ## Controls
 
@@ -238,13 +240,19 @@ New patient cases can be created in the Unity Editor through:
 
 The project is still in development. Areas identified for improvement include:
 
+- Wonky camera movements.
+- The camera doesn't stop when a menu is open.
+- Buttons may not respond from the first click and may require additional clicks.
 - Additional patient scenarios and clinical conditions.
 - More detailed character animations.
+- More immersive and realistic data (Vitals for exemple, the current ones used all fall within the normal/healthy range).
+- Easter Eggs for extra points.
 - Improved environmental audio and sound design.
 - Expanded clinical interactions and assessment procedures.
 - More detailed performance analytics.
 - Improved visual feedback and accessibility.
 - Additional clinical scenarios and decision-making challenges.
+- VR version that produces the same log as the screen version for the same actions.
 
 ## Testing
 
